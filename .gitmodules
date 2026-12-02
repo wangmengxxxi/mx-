@@ -1,0 +1,3 @@
+[submodule "面向受损传感数据的多源时序重叠双聚类预测研究/code/DUET"]
+	path = 面向受损传感数据的多源时序重叠双聚类预测研究/code/DUET
+	url = https://github.com/decisionintelligence/DUET.git
